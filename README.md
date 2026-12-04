@@ -88,4 +88,4 @@ A manual confirmation option is also available through the keypad.
 - Wokwi (Hardware Simulation)
 
 ---
-
+*Developed as part of the CSS332 Microcontrollers and Applications course project.*
