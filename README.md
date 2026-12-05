@@ -19,9 +19,7 @@ Explore the project through the following links:
 - **YouTube Video:** https://youtu.be/wevJhDMo2_M
 - **Wokwi Simulation:** https://wokwi.com/projects/461167741978820609
 
-## Project Files
 
-- `6722780895.pdf` – Arduino source code and project implementation documentation.
 ## Key Features
 
 - **Customizable Medication Schedule:** Allows caregivers to configure time intervals for morning, afternoon, and evening doses.
